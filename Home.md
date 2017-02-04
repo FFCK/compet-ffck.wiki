@@ -1,8 +1,21 @@
 Bienvenue sur le Wiki Compet'FFCK !
 
+### Ressources pour les gestionnaires de compétition
   - [Installation](https://github.com/FFCK/compet-ffck/wiki/Installation)
-  - Utilisation
-     - Creation d'une compétition
+  - Utilisation générale
+     - Récupération d'une compétition
      - Pendant la compétition
      - Finalisation d'une compétition
+  - Spécificités par activités
+     - Course en ligne
+     - Descente
+     - Freestyle
+     - Océan racing
+     - Slalom
   - Problèmes fréquemment rencontrés
+
+### Ressources pour les responsables de commissions
+  - [Fichiers de configuration )(https://github.com/FFCK/compet-ffck/wiki/Configuration)
+  - Editions
+  - Scripts
+  - Connecteurs
