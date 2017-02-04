@@ -3,7 +3,7 @@ Ils se trouvent dans le répertoire d'installation de Compet'FFCK et sont écrit
 https://notepad-plus-plus.org/fr/) ou [Sublime Text](https://www.sublimetext.com/), notamment pour bénéficier de la coloration syntaxique.
 
 Vous trouverez ci-dessous une liste des différents fichiers : 
-- [competFFCK.xml](https://github.com/FFCK/compet-ffck/wiki/Configuration/competFFCK), c'est le fichier de configuration global de Compet'FFCK.
+- [competFFCK.xml](https://github.com/FFCK/compet-ffck/wiki/Configuration-competFFCK), c'est le fichier de configuration global de Compet'FFCK.
 - calendrier.xml
 - competition.xml
 - ...
