@@ -1,0 +1,4 @@
+
+Le fichier [competition.xml](https://github.com/FFCK/compet-ffck/blob/master/Configuration/competition.xml) définit les options de navigation du panneau Compétition de l'arborescence des compétitions. Ce fichier peut éventuellement être édité mais **les modifications seront écrasées à chaque mise à jour de Compet'FFCK**.
+
+Par contre il est possible de créer un autre fichier personnalisé pour définir les options du panneau Perso, par exemple [competition.slalom.xml](https://github.com/FFCK/compet-ffck/blob/master/Configuration/competition.slalom.xml) qui lui sera conservé à chaque mise à jour. Il suffit de copier le fichier competition.xml puis de supprimer les lignes inutiles puis de définir dans le fichier [competFFCK.xml](https://github.com/FFCK/compet-ffck/wiki/Configuration-competition.xml) quel nom de fichier utiliser.
