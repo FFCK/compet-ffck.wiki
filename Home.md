@@ -15,7 +15,7 @@ Bienvenue sur le Wiki Compet'FFCK !
   - Problèmes fréquemment rencontrés
 
 ### Ressources pour les responsables de commissions
-  - [Fichiers de configuration )(https://github.com/FFCK/compet-ffck/wiki/Configuration)
-  - Editions
+  - [Fichiers de configuration](https://github.com/FFCK/compet-ffck/wiki/Configuration)
+  - [Editions](https://github.com/FFCK/compet-ffck/wiki/Editions)
   - Scripts
   - Connecteurs
