@@ -1,8 +1,10 @@
 Bienvenue sur le Wiki Compet'FFCK !
 
-### Ressources pour les gestionnaires de compétition
-  - [Installation](https://github.com/FFCK/compet-ffck/wiki/Installation)
+## Ressources pour les gestionnaires de compétition
+
+  - [Installation et mise à jour](https://github.com/FFCK/compet-ffck/wiki/Installation)
   - Utilisation générale
+     - [Synchronisation des données](https://github.com/FFCK/compet-ffck/wiki/Synchronisation)
      - Récupération d'une compétition
      - Pendant la compétition
      - Finalisation d'une compétition
@@ -14,7 +16,8 @@ Bienvenue sur le Wiki Compet'FFCK !
      - Slalom
   - Problèmes fréquemment rencontrés
 
-### Ressources pour les responsables de commissions
+## Ressources pour les responsables de commissions
+
   - [Fichiers de configuration](https://github.com/FFCK/compet-ffck/wiki/Configuration)
   - [Editions](https://github.com/FFCK/compet-ffck/wiki/Editions)
   - Scripts
