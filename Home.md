@@ -1,6 +1,5 @@
 Bienvenue sur le Wiki Compet'FFCK !
 
-
 ## Ressources pour les gestionnaires de compétition
 
   - [Installation et mise à jour](https://github.com/FFCK/compet-ffck/wiki/Installation)
@@ -16,6 +15,7 @@ Bienvenue sur le Wiki Compet'FFCK !
      - Océan racing
      - Slalom
   - Problèmes fréquemment rencontrés
+  - [Suivi des versions](https://github.com/FFCK/compet-ffck/wiki/Versions)
 
 ## Ressources pour les responsables de commissions
 
