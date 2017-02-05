@@ -7,4 +7,9 @@ Par défaut, Compet'FFCK repose sur une base de données MySQL, pour laquelle il
 
 ## Mise à jour
 
+Pour mettre à jour le logiciel, il suffit de cliquer sur le lien de menu indiqué ci-dessous : 
+
+![](https://github.com/FFCK/compet-ffck/raw/master/Wiki/images/installation/miseAJour.jpg)
+
+Ensuite, suivre les étapes si une nouvelle version est disponible.
 
