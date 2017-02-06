@@ -1,1 +1,28 @@
-Welcome to the compet-ffck wiki!
+Bienvenue sur le Wiki Compet'FFCK !
+
+**Compet'FFCK est le nouveau logiciel de la FFCK pour la gestion des compétitions, mais pas seulement. Pour en savoir un peu plus, et découvrir en quoi Compet'FFCK est différent de FFCanoe, [cliquez-ici](https://github.com/FFCK/compet-ffck/wiki/Presentation)...**
+
+## Ressources pour les gestionnaires de compétition
+
+  - [Installation et mise à jour](https://github.com/FFCK/compet-ffck/wiki/Installation)
+  - Utilisation générale
+     - [Synchronisation des données](https://github.com/FFCK/compet-ffck/wiki/Synchronisation)
+     - Récupération d'une compétition
+     - Pendant la compétition
+     - Finalisation d'une compétition
+  - Spécificités par activités
+     - Course en ligne
+     - Descente
+     - Freestyle
+     - Océan racing
+     - Slalom
+  - Matériel supporté
+  - Problèmes fréquemment rencontrés
+  - [Suivi des versions](https://github.com/FFCK/compet-ffck/wiki/Versions)
+
+## Ressources pour les responsables de commissions
+
+  - [Fichiers de configuration](https://github.com/FFCK/compet-ffck/wiki/Configuration)
+  - [Editions](https://github.com/FFCK/compet-ffck/wiki/Editions)
+  - Scripts
+  - Connecteurs
