@@ -8,7 +8,7 @@ Première version de test pour les responsables de commission.
 * Possibilité de définir la ou les bases de données cibles (MySQL ou SQLite)
 * [exemple competFFCK.xml avec balise database intégrant plusieurs bases](http://www.agil.fr/github/competFFCK.xml)
 * (a noter les balises navigation et connectors pour informations ...)
-
+* livraison du connecteur agil_ffcanoe.lua
 * Les Fenêtres d'administration et de configuration compétition ne sont plus flottantes mais s’intègrent plus classiquement dans le AUI manager.
 * Module d'édition : mise en place d'éditions fonctionnant indépendamment du nombre d'équipiers dans un bateau 
 * [exemple de codes possibles ] (http://www.agil.fr/github/exemple_edition.xml)
