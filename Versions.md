@@ -3,3 +3,9 @@ La page ci-dessous recense les évolutions (corrections de bug, ajouts de foncti
 
 ## 05/02/2017 - Version 1.7.n
 Première version de test pour les responsables de commission.
+
+## 06/02/2017 - Version 1.7.o
+* Possibilité de définir la ou les bases de données cibles (MySQL ou SQLite) dans le fichier competFFCK.xml
+[competFFCK.xml](https://github.com/FFCK/compet-ffck/wiki/Configuration-competFFCK.xml)
+ 
+
