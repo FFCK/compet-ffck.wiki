@@ -6,8 +6,7 @@ Première version de test pour les responsables de commission.
 
 ## 06/02/2017 - Version 1.7.o
 * Possibilité de définir la ou les bases de données cibles (MySQL ou SQLite)
-+ <database> : cette balise du fichier competFFCK.xml à alimenter, ci-joint un exemple ... 
-+ [exemple d'un competFFCK.xml avec plusieurs bases](http://www.agil.fr/github/competFFCK.xml)
++ [exemple competFFCK.xml avec balise <database> intégrant plusieurs bases](http://www.agil.fr/github/competFFCK.xml)
 
  
 
