@@ -13,6 +13,10 @@ Première version de test pour les responsables de commission.
 * Module d'édition : mise en place d'éditions fonctionnant indépendamment du nombre d'équipiers dans un bateau 
 * [exemple de codes possibles ] (http://www.agil.fr/github/exemple_edition.xml)
 
+## 07/02/2017 - Version 1.7.p
+* Correction des 3 premiers bugs signalés (voir les "Issues")
+* Toilettage fenêtre des Paramètres de Compétition  
+
 
  
 
