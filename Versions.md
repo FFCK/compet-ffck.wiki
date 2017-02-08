@@ -17,6 +17,9 @@ Première version de test pour les responsables de commission.
 * Correction des 3 premiers bugs signalés (voir les "Issues") : [n°3](https://github.com/FFCK/compet-ffck/issues/3), [n°4](https://github.com/FFCK/compet-ffck/issues/4), [n°5](https://github.com/FFCK/compet-ffck/issues/5)
 * Toilettage fenêtre des Paramètres de Compétition  
 
-
+## 08/02/2017 - Version 1.7.q
+* Refonte de la fenêtre de l'attribution des dossards 
+notion de décalage des dossards après chaque épreuve
+notion de dossards manquants 
  
 
