@@ -7,7 +7,7 @@ Bienvenue sur le Wiki Compet'FFCK !
   - [Installation et mise à jour](https://github.com/FFCK/compet-ffck/wiki/Installation)
   - Utilisation générale
      - [Synchronisation des données](https://github.com/FFCK/compet-ffck/wiki/Synchronisation)
-     - Récupération d'une compétition
+     - [Récupération d'une compétition](https://github.com/FFCK/compet-ffck/wiki/R%C3%A9cup%C3%A9ration-d'une-comp%C3%A9tition)
      - Pendant la compétition
      - Finalisation d'une compétition
   - Spécificités par activités
