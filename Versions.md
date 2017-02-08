@@ -19,7 +19,7 @@ Première version de test pour les responsables de commission.
 
 ## 08/02/2017 - Version 1.7.q
 * Refonte de la fenêtre de l'attribution des dossards 
-notion de décalage des dossards après chaque épreuve
-notion de dossards manquants 
+* notion de décalage des dossards après chaque épreuve
+* notion de dossards manquants 
  
 
