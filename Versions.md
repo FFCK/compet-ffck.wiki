@@ -21,5 +21,10 @@ Première version de test pour les responsables de commission.
 * Refonte de la fenêtre de l'attribution des dossards 
 * notion de décalage des dossards après chaque épreuve
 * notion de dossards manquants 
+
+## 09/02/2017 - Version 1.7.r
+* Mise en place des nouveaux droits pour les utilisateurs niveau 2 (admin sportif) 
+[cahier des charges Cyril Leblond ] (http://www.agil.fr/github/CompetFFCK - admin sportif.docx)
+* Fenêtre Programme des Epreuves (pas fini mais on commence à voir tous les principes ...)
  
 
