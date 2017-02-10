@@ -26,5 +26,7 @@ Première version de test pour les responsables de commission.
 * Mise en place des nouveaux droits pour les utilisateurs niveau 2 (admin sportif) 
 [cahier des charges Cyril Leblond ] (http://www.agil.fr/github/CompetFFCK - admin sportif.docx)
 * Fenêtre Programme des Epreuves (pas fini mais on commence à voir tous les principes ...)
- 
+
+## 10/02/2017 - Version 1.7.s
+* Correction Bug Droit Niveau 3 (ADMINISTRATEUR_MANIFESTATIONS) 
 
