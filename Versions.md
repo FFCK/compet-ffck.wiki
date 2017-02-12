@@ -30,3 +30,9 @@ Première version de test pour les responsables de commission.
 ## 10/02/2017 - Version 1.7.s
 * Correction Bug Droit Niveau 3 (ADMINISTRATEUR_MANIFESTATIONS) 
 
+## 12/02/2017 - Version 1.7.t
+* Affichage dans la barre de Statut du niveau d'identification (Niveau de 1 à 3)
+* Prise en compte des 2 types d'Incriptions en Slalom : Base bateaux / C2 - N2 et Base bateaux / C2 - N1
+
+
+
