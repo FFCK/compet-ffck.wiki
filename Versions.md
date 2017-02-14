@@ -34,5 +34,9 @@ Première version de test pour les responsables de commission.
 * Affichage dans la barre de Statut du niveau d'identification (Niveau de 1 à 3)
 * Prise en compte des 2 types d'Incriptions en Slalom : Base bateaux / C2 - N2 et Base bateaux / C2 - N1
 
+## 14/02/2017 - Version 1.7.u
+* Accès en Lecture des tables d'administrations pour les profils de niveau 2 
+* Gestion complète des tables Officiel, Type Course , Programme Epreuve pour les profils de niveau 2 
+* Correction Bug Affichage Surclassement
 
 
