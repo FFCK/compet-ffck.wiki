@@ -39,4 +39,9 @@ Première version de test pour les responsables de commission.
 * Gestion complète des tables Officiel, Type Course , Programme Epreuve pour les profils de niveau 2 
 * Correction Bug Affichage Surclassement
 
+## 15/02/2017 - Version 1.7.v
+* Correction Bug [n°9](https://github.com/FFCK/compet-ffck/issues/9)
+* Correction Bug [n°11](https://github.com/FFCK/compet-ffck/issues/11)
+* Correction Bug [n°12](https://github.com/FFCK/compet-ffck/issues/12)
+
 
