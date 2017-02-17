@@ -44,4 +44,7 @@ Première version de test pour les responsables de commission.
 * Correction Bug [n°11](https://github.com/FFCK/compet-ffck/issues/11)
 * Correction Bug [n°12](https://github.com/FFCK/compet-ffck/issues/12)
 
+## 16/02/2017 - Version 1.7.w
+* Version pour validation choix ergonomique sur la gestion du Programme Epreuve
+
 
