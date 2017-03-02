@@ -47,4 +47,7 @@ Première version de test pour les responsables de commission.
 ## 16/02/2017 - Version 1.7.w
 * Version pour validation choix ergonomique sur la gestion du Programme Epreuve
 
+## 02/03/2017 - Version 1.7.y
+* Robotisation des "Etat Inscription"
+ 
 
