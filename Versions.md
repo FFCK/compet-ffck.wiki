@@ -52,3 +52,5 @@ Première version de test pour les responsables de commission.
 
 ## 27/03/2017 - Version 1.7.y
 * Correction Bug [n°13](https://github.com/FFCK/compet-ffck/issues/13)
+* Correction Bug [n°15](https://github.com/FFCK/compet-ffck/issues/15)
+
