@@ -50,7 +50,7 @@ Première version de test pour les responsables de commission.
 ## 02/03/2017 - Version 1.7.y
 * Robotisation des "Etat Inscription"
 
-## 27/03/2017 - Version 1.7.y
+## 27/03/2017 - Version 1.8.b
 * Correction Bug [n°12](https://github.com/FFCK/compet-ffck/issues/12)
 * Correction Bug [n°13](https://github.com/FFCK/compet-ffck/issues/13)
 * Correction Bug [n°15](https://github.com/FFCK/compet-ffck/issues/15)
