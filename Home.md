@@ -21,7 +21,7 @@ Bienvenue sur le Wiki Compet'FFCK !
   - [Suivi des versions](https://github.com/FFCK/compet-ffck/wiki/Versions)
 
 ## Ressources pour les responsables de commissions
-
+  - [Inscriptions en ligne](https://github.com/FFCK/compet-ffck/wiki/Inscription-en-ligne)
   - [Fichiers de configuration](https://github.com/FFCK/compet-ffck/wiki/Configuration)
   - [Editions](https://github.com/FFCK/compet-ffck/wiki/Editions)
   - Scripts
