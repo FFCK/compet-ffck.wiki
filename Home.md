@@ -18,7 +18,7 @@ Bienvenue sur le Wiki Compet'FFCK !
      - Slalom
   - Matériel supporté
   - Problèmes fréquemment rencontrés
-  - [Suivi des versions](https://github.com/FFCK/compet-ffck/wiki/Versions)
+  - [Suivi des versions](https://github.com/FFCK/compet-ffck/wiki/Versions) ([Ancienne page](https://github.com/FFCK/compet-ffck/wiki/Versions-1.X))
 
 ## Ressources pour les responsables de commissions
   - [Inscriptions en ligne](https://github.com/FFCK/compet-ffck/wiki/Inscriptions-en-ligne)
