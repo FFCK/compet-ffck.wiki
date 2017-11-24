@@ -16,6 +16,7 @@ Bienvenue sur le Wiki Compet'FFCK !
      - Freestyle
      - Océan racing
      - Slalom
+  - [Configuration avancée](https://github.com/FFCK/compet-ffck/wiki/Configuration-avanc%C3%A9e)
   - Matériel supporté
   - Problèmes fréquemment rencontrés
   - [Suivi des versions](https://github.com/FFCK/compet-ffck/wiki/Versions) ([Ancienne page](https://github.com/FFCK/compet-ffck/wiki/Versions-1.X))
