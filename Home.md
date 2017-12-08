@@ -8,6 +8,7 @@ Bienvenue sur le Wiki Compet'FFCK !
   - Utilisation générale
      - [Synchronisation des données](https://github.com/FFCK/compet-ffck/wiki/Synchronisation)
      - [Récupération d'une compétition](https://github.com/FFCK/compet-ffck/wiki/R%C3%A9cup%C3%A9ration-d'une-comp%C3%A9tition)
+     - [Affectation des dossards](https://github.com/FFCK/compet-ffck/wiki/Affectation-des-dossards)
      - Pendant la compétition
      - Finalisation d'une compétition
   - Spécificités par activités
