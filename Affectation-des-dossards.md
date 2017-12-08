@@ -1,0 +1,3 @@
+* Dans la base locale, faire un clic droit sur la course, puis cliquer sur "Inscription".
+* Cliquer sur le bouton "Outils", puis sur "Mise à jour Totale", confirmer. Les embarcations inscrites sont alors mises à jour avec la base des licenciés et des bateaux (d'où l'importance d'[avoir des bases à jour](https://github.com/FFCK/compet-ffck/wiki/Synchronisation).
+* Fermer la fenêtre, faire un clic droit sur la course, puis cliquer sur "Dossard". 
