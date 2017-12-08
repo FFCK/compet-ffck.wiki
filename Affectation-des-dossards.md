@@ -11,7 +11,13 @@ Il est possible de changer l'ordre par défaut des épreuves.
 
 ### Affectation des dossards
 * Tout d'abord, il est possible de définir des "Dossards Interdits" (en cas de dossards manquants par exemple), en cliquant sur le bouton du même nom.
+![](https://github.com/FFCK/compet-ffck/blob/master/Wiki/images/affectationDossards/01-affectation.jpg)
 * Pour commencer l'affectation automatique des dossards, cliquer sur l'icone de la première ligne, dans la colonne "Dossard", rentrer le numéro du premier dossard, puis appuyer sur "Entrée". L'ensemble des dossards est alors affecté automatiquement.
+![](https://github.com/FFCK/compet-ffck/blob/master/Wiki/images/affectationDossards/02-affectation.jpg)
 * Il est possible de définir le premier dossard de chaque épreuve (lorsque l'on souhaite par exemple laisser des dossards vides entre deux épreuves). Pour cela, cliquer dans la colonne "Dossard", sur l'icône correspondant à l'épreuve, définir le dossard de départ, puis cliquer sur "Entrée". Tous les dossards suivant sont alors mis à jour. Procéder ainsi pour chaque épreuve si besoin. Noter sur la capture d'écran ci-dessus la première colonne rouge, qui indique des modifications non enregistrées. A tout moment, il est possible d'enregistrer les modifications en cliquant sur "Enregistrer".
+* Il est possible de rajouter un dossard vide de manière individuelle, pour n'importe quel dossard (comme pour un dossard interdit), en cliquant sur l'icône "+" dans la colonne "Décalage". L'opération inverse est possible en cliquant sur le bouton "-".
+![](https://github.com/FFCK/compet-ffck/blob/master/Wiki/images/affectationDossards/03-affectation.jpg)
+![](https://github.com/FFCK/compet-ffck/blob/master/Wiki/images/affectationDossards/04-affectation.jpg)
+* Ne pas oublier d'enregistrer les modifications.
 
 
