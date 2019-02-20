@@ -17,3 +17,12 @@ Pour les compétitions dont les inscriptions se font à partir d'une liste de ba
 * Choisir le type d'inscription. Si la course se base sur une liste de référence, choisir 2 comme Type Inscription, et renseigner le code de la liste relevé précédemment dans le champs Code Liste.
 * Enregistrer les paramètres.
 
+### Récupérer la liste des contacts clubs
+L'organisateur peut avoir besoin de contacter les responsables de club ayant inscrits des embarcations, voilà comment faire:
+* S'authentifier dans CompetFFCK
+* Faire un clic droit de la course concernée sur le cloud
+* Cliquer sur Inscriptions, puis sur Outils, Journal total des inscriptions
+* Clic droit, Copie totale vers le presse papier
+* Ouvrir un tableur (Excel, LibreOffice Calc ou autre), et coller le contenu
+* Il faut enfin supprimer les doublons, sur la base de la colonne Code_adherent
+
